@@ -26,3 +26,5 @@ EOQ;
 $this->db->query($tasksQuery, array($done, $id));
 
 ```
+
+Both of these versions use the method [prepare](https://github.com/Evaneos/berthe/blob/master/src/Berthe/DAL/DefaultDbWriter.php#L63)
